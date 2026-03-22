@@ -1,0 +1,17 @@
+#primer punto recursividad 
+def contador(text):
+    contar = text.split()
+    i=0
+    for i in x:
+        suma = sum(len(x)-1)
+        if suma >=4:
+            i=i+1
+    return 1
+def palabra(str):
+        linea = input(f"ingrese la palabra que desa contar {i+1}")
+        print("el numero de veces que se cuenta es:" + contador)
+#segunto punto
+def archivo():
+    with open("datos.txt","r") as archivo:
+        print("\nContando desde la posicion 0:"+contador)
+        print(archivo.txt)
